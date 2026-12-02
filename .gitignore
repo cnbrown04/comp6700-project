@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.llm_cache/
+.hadolint_cache/
+output/
+build/
+dist/
+*.spec
+data/
+dockerfiles.zip
+*.pdf

@@ -1,0 +1,10 @@
+[
+ {
+  "file": "278746914.Dockerfile",
+  "error": "hadolint: Data.Text.Internal.Fusion.Common.index: Index too large\nCallStack (from HasCallStack):\n  error, called at src/Data/Text/Internal/Fusion/Common.hs:944:24 in text-1.2.5.0-B336hruu8LkEc19BqHCzAw:Data.Text.Internal.Fusion.Common"
+ },
+ {
+  "file": "5ebbc604b27076c59dd0a03f37d186921de5fa60.Dockerfile",
+  "error": "hadolint: Data.Text.Internal.Fusion.Common.index: Index too large\nCallStack (from HasCallStack):\n  error, called at src/Data/Text/Internal/Fusion/Common.hs:944:24 in text-1.2.5.0-B336hruu8LkEc19BqHCzAw:Data.Text.Internal.Fusion.Common"
+ }
+]

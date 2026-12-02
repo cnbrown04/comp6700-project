@@ -1,0 +1,27 @@
+base device,2.11 Ensure base device size is not changed until needed
+base device,2.12 Ensure base device size is not changed until needed
+cgroup usage,2.10 Ensure the default cgroup usage has been confirmed
+cgroup usage,2.11 Ensure the default cgroup usage has been confirmed
+containers,2.14 Ensure containers are restricted from acquiring new privileges
+containers,2.15 Ensure containers are restricted from acquiring new privileges
+daemon-wide custom seccomp profile,2.17 Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+daemon-wide custom seccomp profile,2.18 Ensure that a daemon-wide custom seccomp profile is applied if appropriate
+devicemapper storage driver,2.7 Ensure devicemapper storage driver is not used
+docker client commands,2.12 Ensure that authorization for Docker client commands is enabled
+docker client commands,2.13 Ensure that authorization for Docker client commands is enabled
+docker daemon,2.7 Ensure TLS authentication for Docker daemon is configured
+docker daemon,2.8 Ensure TLS authentication for Docker daemon is configured
+docker socket,1.1.9 Ensure auditing is configured for Docker files and directories - docker.sock
+docker socket,1.1.9 Ensure auditing is configured for Docker files and directories - docker.socket
+experimental features,2.18 Ensure that experimental features are not implemented in production
+experimental features,2.19 Ensure that experimental features are not implemented in production
+live restore service,2.15 Ensure live restore is enabled
+live restore service,2.16 Ensure live restore is enabled
+logging.service,2.13 Ensure centralized and remote logging is configured
+logging.service,2.14 Ensure centralized and remote logging is configured
+ulimit,2.8 Ensure the default ulimit is configured appropriately
+ulimit,2.9 Ensure the default ulimit is configured appropriately
+user namespace,2.10 Enable user namespace support
+user namespace,2.9 Enable user namespace support
+userland proxy,2.16 Ensure Userland Proxy is Disabled
+userland proxy,2.17 Ensure Userland Proxy is Disabled
